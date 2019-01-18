@@ -1,3 +1,2 @@
 ## Hugflæði (Brainstorm)
-Hér skráið þið allar hugmyndir um verkefni sem þið fáið, munið að engin hugmynd er vitlaus.  
-Þegar þið eruð komin með 10 eða fleiri hugmyndir skulið þið velja þá sem ykkur líst best á. 
+Ég og jens ætlum að gera fjarstýrðan bíl. Hægt verður að stýra bílnum með fjarstýringu en verður hann með innbyggða sjálfstýringu (e. autopilot) sem við þróum. Við Jens erum miklir aðdáendur bílaframleiðandas TESLA og kom innblásturinn fyrir verkefnið þaðan.
