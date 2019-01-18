@@ -1,1 +1,0 @@
-VElkomin/nn á wiki-ið okkar. Smelltu á linkana hér til hægri til að skoða verkefnið nánar.
