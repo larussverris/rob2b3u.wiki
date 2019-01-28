@@ -1,8 +1,8 @@
-## Inngangur
-Hér skal gera lýsingu á verkefninu þ.e hvað,  hvernig og  hvaða forritunarmál, fyrir hverja og hvaða notagildi verkefnið hefur. 
-Minnst 500 orð. Notagildi skiptir miklumáli, reynið að sjá fyrir ykkur hverjir geti notað vélmennið ykkar og í hvaða tilgangi.  
-Þá kemur í ljós að 500 orð er frekar lítið :-) Hér er gott að byrja á því að lesa til um Arduino,Rasberry PI, V5 EDR eða VEX EDR en allt hjá þeim er open-sourse eða næstum því :-(
-og svo er hægt að lesa sér til um efnið í útgefnum bókum sem "programming Arduino" Hér er gott að lýsa högun kerfisins með orðum og
-mynd sem þið getið gert í draw.io sjá mynd:  ATH!! muna að setja ykkar eigin texta hér og taka minn út. Það að vinna sjálfstætt er algjör nauðsyn þ.e þið finnið mismunandi leiðir til að leysa verkefnið og ekki víst að kennari hafi lausnir á öllu þó góður sé.
-Myndin er af högun kerfis sem ég gerði fyrir arduino, ekki nota hana, hannið ykkar eigin högun.
-![Mynd af högun kerfis](https://github.com/eirben/rob2b3u/blob/master/skyrsla/img/system.png)
+# Inngangur
+Ég og jens ætlum að þróa sjálfkeyrandi bíl. Hægt verður að stýra bílnum með fjarstýringu en verður hann með innbyggða sjálfstýringu (e. autopilot) kerfi sem við þróum. Við Jens erum miklir aðdáendur bílaframleiðandans TESLA og hvað þeir hafa verið að þróa í gegn um tíðina. Við erum mjög hrifnir af "autopilot" kerfinu sem fylgir öllum bílunum þeirra og kom innblásturinn fyrir verkefnið þaðan.
+Bíllinn okkar verður umlukinn sonar skynjurum. Skynjararnir gera bílnum kleift að skynja hluti 360 gráður í kring um sig í allt að 3m fjarlægð. Skynjararnir geta greint fyrirstöðu og hættur í miklu regni, þoku, snjó og gera þeir aksturinn öruggari en hjá flestum mennskum bílstjórum.
+Framan á bílnum verður snjall-myndavél sem getur greint allskyns hluti. sem dæmi má nefna umferðarljós, veglínur, skilti, og bílinn að framan. Bíllinn mun geta keyrt í og úr bílastæðum. Markmiðið okkar er að gera bílinn alveg sjálfkeyrandi.
+Í þessu verkefni notum við VEX kerfið. Við notum VEX edr sem heila bílsins þar sem það kerfi er einfalt, þæginlegt og höfum við mikla reynslu af því umhverfi. Við jens höfum verið að forrita í c++ mikið í gegn um tíðina og er það tungumálið sem við notum í þessu verkefni.
+Þessi sjálfkeyrandi bíll er ætlaður þeim sem vilja gera annað en að hafa augun á veginum í hvert skipti sem þeir vilja fara leiðar sinnar.
+
+![](https://www.tesla.com/sites/default/files/styles/customer_2x_mobile_1200x816/public/media-vimeo/154227644.jpg?itok=SxpRtYij)
