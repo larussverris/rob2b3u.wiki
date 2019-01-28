@@ -1,4 +1,4 @@
-# Inngangur
+# Sjálfkeyrandi bíll
 Ég og jens ætlum að þróa sjálfkeyrandi bíl. Hægt verður að stýra bílnum með fjarstýringu en verður hann með innbyggða sjálfstýringu (e. autopilot) kerfi sem við þróum. Við Jens erum miklir aðdáendur bílaframleiðandans TESLA og hvað þeir hafa verið að þróa í gegn um tíðina. Við erum mjög hrifnir af "autopilot" kerfinu sem fylgir öllum bílunum þeirra og kom innblásturinn fyrir verkefnið þaðan.
 Bíllinn okkar verður umlukinn sonar skynjurum. Skynjararnir gera bílnum kleift að skynja hluti 360 gráður í kring um sig í allt að 3m fjarlægð. Skynjararnir geta greint fyrirstöðu og hættur í miklu regni, þoku, snjó og gera þeir aksturinn öruggari en hjá flestum mennskum bílstjórum.
 Framan á bílnum verður snjall-myndavél sem getur greint allskyns hluti. sem dæmi má nefna umferðarljós, veglínur, skilti, og bílinn að framan. Bíllinn mun geta keyrt í og úr bílastæðum. Markmiðið okkar er að gera bílinn alveg sjálfkeyrandi.
