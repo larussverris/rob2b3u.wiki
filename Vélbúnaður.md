@@ -1,5 +1,4 @@
-## Vélbúnaður 
-<img src="http://cdn.shopify.com/s/files/1/1479/5372/products/v5-logo_2_grande.jpg?v=1530207270" width="130">
+ <img src="http://cdn.shopify.com/s/files/1/1479/5372/products/v5-logo_2_grande.jpg?v=1530207270" width="130">
 
 
 | Búnaður| Listi |
